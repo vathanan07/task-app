@@ -1,0 +1,13 @@
+/* assets/style.css */
+body { background: #f7f9fc; }
+.card { border: none; }
+.table td, .table th { vertical-align: middle; }
+.table-warning { --bs-table-bg: #fff3cd; }
+.table-danger { --bs-table-bg: #f8d7da; }
+.table-success { --bs-table-bg: #d1e7dd; }
+.navbar-brand { font-weight:700; letter-spacing: .4px; }
+.btn-outline-primary { border-radius: 6px; }
+.card .card-title { margin-bottom: 1rem; font-weight:600; }
+@media (max-width: 767px) {
+  .col-lg-4, .col-lg-8 { flex: 0 0 100%; max-width: 100%; }
+}
